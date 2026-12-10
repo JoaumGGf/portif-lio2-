@@ -82,10 +82,10 @@ Os dados são carregados de forma assíncrona utilizando `fetch` e `useEffect`.
 
 ## Links
 
-- **GitHub: https://github.com/JoaumGGf
-- **LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-gabriel-guimar%C3%A3es-fernandes-5a6b77416/
-- **E-mail: joaoga2543@gmail.com
-- **Portfólio online: https://portfolio-profissional-nine-psi.vercel.app/v
+- GitHub: https://github.com/JoaumGGf
+- LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-gabriel-guimar%C3%A3es-fernandes-5a6b77416/
+- E-mail: joaoga2543@gmail.com
+- Portfólio online: https://portfolio-profissional-nine-psi.vercel.app/v
 
 ## Reflexão
 
